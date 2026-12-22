@@ -1,3 +1,6 @@
+v1.1.7
+- Update vite: ^6.4.5 -> ^6.4.6
+
 v1.1.6
 - Maintenance release: dependency updates
 
